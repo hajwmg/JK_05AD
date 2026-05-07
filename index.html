@@ -534,6 +534,38 @@
 
 
 
+
+    .spec.billable {
+      position: relative;
+      border: 2px solid var(--orange);
+      background:
+        linear-gradient(180deg, rgba(232, 91, 31, .08), rgba(255, 253, 250, 1));
+      box-shadow: 0 18px 36px rgba(232, 91, 31, .12);
+    }
+
+    .spec.billable h3 {
+      color: var(--black);
+      font-weight: 950;
+    }
+
+    .billable-badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      margin-bottom: 10px;
+      padding: 0 10px;
+      border-radius: 999px;
+      background: var(--orange);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 950;
+      letter-spacing: -.02em;
+    }
+
+    .spec.not-billable {
+      opacity: .74;
+    }
+
     .video-wrap {
       position: relative;
       width: 100%;
@@ -776,24 +808,26 @@
             <span class="tag">4가지 검사 방식</span>
           </div>
           <div class="spec-grid">
-            <div class="spec">
+            <div class="spec billable">
+              <span class="billable-badge">비급여 청구 가능</span>
               <h3>Sonotubometry Test</h3>
-              <p>비강에서 전달되는 음향을 측정하여 이관의 기능을 검사합니다.</p>
+              <p>비강에서 전달되는 음향을 측정하여 이관의 기능을 검사합니다. FZ738 산정 기준에 포함됩니다.</p>
             </div>
-            <div class="spec">
+            <div class="spec billable">
+              <span class="billable-badge">비급여 청구 가능</span>
               <h3>TTAG Test</h3>
-              <p>발살바법 또는 토인비법으로 공기를 이관에 통과시켜 높아진 압력을 통해 기능을 검사합니다.</p>
+              <p>발살바법 또는 토인비법으로 공기를 이관에 통과시켜 높아진 압력을 통해 기능을 검사합니다. FZ738 산정 기준에 포함됩니다.</p>
             </div>
-            <div class="spec">
+            <div class="spec not-billable">
               <h3>Impedance Test</h3>
               <p>이관을 통해 고막으로 전달되는 압력을 측정합니다. 고막 천공 시 사용하지 않습니다.</p>
             </div>
-            <div class="spec">
+            <div class="spec not-billable">
               <h3>Inflation-Deflation Method</h3>
               <p>외이도에 감압 또는 가압을 하여 이관이 개방되는 것을 통해 기능을 검사합니다.</p>
             </div>
           </div>
-          <div class="note-box">객관적인 검사 결과 도출, 이관개방증/이관폐쇄증 평가, 중이 수술 후 결과 평가에 활용 가능합니다.</div>
+          <div class="note-box">비급여 행위코드 FZ738은 Sonotubometry 및 TTAG 검사 방식에 적용됩니다. Impedance 및 Inflation-Deflation 방식은 장비 내 검사 기능으로 제공되나, 본 비급여 청구 가능 영역과는 구분하여 안내하는 것을 권장합니다.</div>
         </section>
 
         <section class="card" id="flow">
